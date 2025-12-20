@@ -1,0 +1,17 @@
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\bin\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.exe
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\bin\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.deps.json
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\bin\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.runtimeconfig.json
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\bin\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.dll
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\bin\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.pdb
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı_Araç_Kiralama_Rezervasyon_Sistemi.Form1.resources
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.csproj.GenerateResource.cache
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.AssemblyInfoInputs.cache
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.AssemblyInfo.cs
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.dll
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\refint\Akıllı Araç Kiralama Rezervasyon Sistemi.dll
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.pdb
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı Araç Kiralama Rezervasyon Sistemi.genruntimeconfig.cache
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\ref\Akıllı Araç Kiralama Rezervasyon Sistemi.dll
+C:\Users\semih\OneDrive\Desktop\Akıllı Araç Kiralama Rezervasyon Sistemi\Akıllı Araç Kiralama Rezervasyon Sistemi\obj\Debug\net8.0-windows\Akıllı_Araç_Kiralama_Rezervasyon_Sistemi.Properties.Resources.resources
