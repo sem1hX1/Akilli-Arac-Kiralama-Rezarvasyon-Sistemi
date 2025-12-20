@@ -40,4 +40,4 @@ Proje içerisinde dökümanda istenen **minimum 10 fonksiyon** kuralı kapsamın
 3. `F5` tuşu ile projeyi başlatın.
 
 ---
-*Bu proje C# Programlama dersi bitirme ödevi kapsamında hazırlanmıştır.*
+*Bu proje techcareer.net c# ile Kodlama Bootcamp 1.Sınıf Bitime Projesi kapsamında hazırlanmıştır.*
