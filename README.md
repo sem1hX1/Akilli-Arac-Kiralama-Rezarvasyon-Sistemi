@@ -3,16 +3,16 @@
 Bu proje, bir araç kiralama firmasının rezervasyon süreçlerini dijitalleştirmek amacıyla **C# Windows Forms** ortamında geliştirilmiştir. Yazılım, nesne yönelimli programlama prensipleri ve dinamik fonksiyon kullanımı üzerine kurgulanmıştır.
 
 ## 🖼️ Ekran Görüntüleri
-*(Resimlerin görünmesi için GitHub'da 'Screenshots' klasörü oluşturup içine resimleri atmanız gerekir)*
+
 
 ### 1. Giriş Paneli
-![Giriş Ekranı](Screenshots/giris.png)
+![Giriş Ekranı](Screenshots/loginpanel.png)
 
 ### 2. Rezervasyon ve Araç Yönetimi
-![Ana Sayfa](Screenshots/anasayfa.png)
+![Ana Sayfa](Screenshots/Anasayfa.png)
 
 ### 3. Raporlama ve İstatistikler
-![Raporlama](Screenshots/rapor.png)
+![Raporlama](Screenshots/FirmaDurumRaporu.png)
 
 ## 🚀 Öne Çıkan Özellikler
 * **Güvenlik:** Dinamik güvenlik kodu doğrulamalı giriş sistemi.
